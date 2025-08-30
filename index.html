@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="getMenu()">
+  <!-- Navbar -->
+  <header class="navbar">
+    <input type="text" placeholder="Search Food Item">
+    <button class="btn">Signup</button>
+    <button class="btn">Login</button>
+  </header>
+
+  <!-- Sidebar + Content -->
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <img src="https://cdn-icons-png.flaticon.com/512/1995/1995574.png" alt="logo">
+      <h2>Your Restaurant Menu</h2>
+      <p>Your Slogan</p>
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="#">Order</a>
+      <a href="#">Profile</a>
+      <a href="#">Logout</a>
+      <h3>More About Us</h3>
+      <a href="#">Our Blog</a>
+      <a href="#">Upcoming Dishes</a>
+      <a href="#">Our Story</a>
+      <a href="#">Social Media Links</a>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content">
+      <div class="hero-banner">
+        <h1>Weekend Special Delicious Food Menu</h1>
+        <p>Up to 50% OFF – Order Now</p>
+      </div>
+      <h2>Menu</h2>
+      <div id="menu-container" class="menu-grid">
+        <!-- Food items from JSON will load here -->
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
